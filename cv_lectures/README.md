@@ -13,9 +13,3 @@
 | Без стратификации | 0.01 | 99,75% | 0,9975 | 15 |
 
 Все числа в таблице относятся к десятой эпохе. Первые две строки сравниваются на одних и тех же фотографиях. В третьем запуске меняется состав валидации.
-
-## Запуск
-
-В Colab выберите GPU и запустите все ячейки. Ноутбук сам скачает и проверит архив. При необходимости его можно положить в `/content` под именем `indoor-outdoor.zip`. [Открыть в Colab](https://colab.research.google.com/github/NikitaVinokurov27/cv2025-homework/blob/main/cv_lectures/hw1_indoor_outdoor.ipynb) · [Скачать архив](https://github.com/NikitaVinokurov27/cv2025-homework/releases/download/indoor-outdoor-dataset/indoor-outdoor.zip)
-
-Для локального запуска в Jupyter задайте `CV_HW1_DIR` перед запуском ядра. Подготовленные изображения и результаты сохраняются в этой папке.
