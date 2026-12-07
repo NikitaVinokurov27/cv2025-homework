@@ -8,7 +8,7 @@
 
 Используется ResNet18 с предобученными весами, последний полносвязный слой заменён на слой с двумя выходами. Функция потерь — cross-entropy, оптимизатор — SGD. Базовые параметры обучения: lr = 0.01, batch size = 128, 10 эпох.
 
-## Результаты экспериментов
+## Результаты Colab
 
 | Разбиение | LR | Accuracy (val) | Macro-F1 |
 |---|---:|---:|---:|
@@ -26,6 +26,4 @@
 - [Метрики по эпохам](metrics.csv)
 - [Архив с данными](https://github.com/NikitaVinokurov27/cv2025-homework/releases/download/indoor-outdoor-dataset/indoor-outdoor.zip) (457,4 МБ)
 
-Для повторного обучения [открыть ноутбук в Colab](https://colab.research.google.com/github/NikitaVinokurov27/cv2025-homework/blob/main/cv_lectures/hw1_indoor_outdoor.ipynb), выбрать GPU и выполнить ячейки. Архив загружается автоматически.
-
-Сохранённые результаты получены в Colab. В версии для повторного запуска исправлен отступ, изменён источник загрузки архива и установлен num_workers=0. [Предупреждения исходного запуска](dataloader_warnings.txt). Повторное выполнение на GitHub можно проверить в [Actions](https://github.com/NikitaVinokurov27/cv2025-homework/actions/runs/47875134440).
+В Colab выберите GPU и запустите все ячейки. Ноутбук сам скачает архив с изображениями. [Открыть в Colab](https://colab.research.google.com/github/NikitaVinokurov27/cv2025-homework/blob/main/cv_lectures/hw1_indoor_outdoor.ipynb)
